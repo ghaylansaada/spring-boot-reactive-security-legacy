@@ -1,6 +1,12 @@
-# Spring Boot Reactive Security
+# Spring Boot Reactive Security — Legacy
 
-A production-ready, **annotation-driven** security framework for Spring Boot **WebFlux** applications that eliminates boiler-plate configuration while enforcing strict authentication, authorization, and rate-limiting policies out-of-the-box.
+> **Archived — No longer maintained**
+>
+> This project has been discontinued and is preserved for historical reference only. It is not recommended for production use or new development.
+
+An annotation-driven security framework for Spring Boot WebFlux, designed to standardize authentication, authorization, endpoint security policies, and distributed rate limiting.
+
+For new applications, use Spring Security's native capabilities and established extension mechanisms.
 
 ## Overview
 
